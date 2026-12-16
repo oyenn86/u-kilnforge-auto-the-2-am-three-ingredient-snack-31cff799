@@ -12,6 +12,7 @@ ENTRY = "Pickle-Chip Grilled Cheese. You need: 2 slices of bread, 1 slice of che
 
 
 def main() -> None:
+    assert 1 <= len(ENTRY) <= 600, f"entry gate failed: {len(ENTRY)} chars"
     out_dir = Path(os.environ.get("OUTPUT_DIR", "/output"))
     try:
         out_dir.mkdir(parents=True, exist_ok=True)
